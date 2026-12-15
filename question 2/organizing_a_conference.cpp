@@ -4,7 +4,7 @@
 //for each employee i:
 
 // 1. the cost of sending the employee directly to  city A is A[i]
-// 2.to travel to city b the employrr mst first stop at a transit hub 
+// 2.to travel to city b the employrr must first stop at a transit hub 
 //the total cost to city b
 // min(A[I],B[i])+B[i]
 /*where :
